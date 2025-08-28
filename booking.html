@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book a Design - CEWSTITCHES</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #111;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #e60023;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin-left: 20px;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .booking-header {
+      background: url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2') center/cover no-repeat;
+      padding: 80px 20px;
+      text-align: center;
+      color: #fff;
+      background-blend-mode: color;
+      background-color: #11111163;
+    }
+
+    .booking-header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .booking-header p {
+      font-size: 1.2rem;
+      color: #ddd;
+    }
+
+    .booking-form-wrapper {
+      max-width: 700px;
+      margin: 60px auto;
+      background: #1c1c1c;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.05);
+    }
+
+    .booking-form-wrapper h2 {
+      color: #e60023;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background: #222;
+      border: 1px solid #444;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    form input::file-selector-button {
+      background: #e60023;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    form button {
+      background: #e60023;
+      color: white;
+      border: none;
+      padding: 14px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    form button:hover {
+      background: #b3001b;
+    }
+
+  .site-footer {
+  background: #111;
+  color: #eee;
+  padding: 60px 20px 30px;
+  font-size: 0.95rem;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+.footer-section {
+  flex: 1 1 250px;
+}
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #e60023;
+  font-size: 1.1rem;
+}
+.footer-section p, .footer-section a {
+  color: #ccc;
+  text-decoration: none;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+.footer-section ul li a:hover {
+  color: #fff;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.logo i {
+  color: #e60023;
+}
+.socials a {
+  margin-right: 10px;
+  color: #ccc;
+  font-size: 1.2rem;
+}
+.socials a:hover {
+  color: #e60023;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  font-size: 0.85rem;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-section {
+    padding-bottom: 20px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+   <a href="index.html" class="logo">
+  <i class="fas fa-cut" style="color: #e60023; font-size: 1.8rem;"></i> CEWSTITCHES
+</a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="booking.html">Book</a>
+      <a href="testimonies.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="booking-header">
+    <h1>Book Your Design</h1>
+    <p>Send us your details and preferred style</p>
+  </section>
+
+  <!-- Booking Form -->
+  <div class="booking-form-wrapper">
+    <h2>Booking Form</h2>
+<form action="https://formsubmit.co/kelvinekere026@gmail.com" method="POST" enctype="multipart/form-data">
+
+      <!-- Change 'YOUR_EMAIL@example.com' to your own email -->
+      <input type="text" name="Full Name" placeholder="Your Full Name" required>
+      <input type="email" name="Email" placeholder="Your Email" required>
+      <input type="tel" name="Phone" placeholder="Phone Number" required>
+      <input type="text" name="Location" placeholder="Your Location" required>
+      <textarea name="Measurement or Notes" rows="5" placeholder="Measurements / Additional Notes..." required></textarea>
+      <label style="margin-bottom: 10px; display: block;">Upload Design Image:</label>
+      <input type="file" name="Design Image" accept="image/*" required>
+      <button type="submit">Submit Booking</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-section brand">
+      <a href="index.html" class="logo">
+        <i class="fas fa-cut"></i> CEWSTITCHES
+      </a>
+      <p>Your trusted partner in bespoke tailoring and custom designs.</p>
+    </div>
+
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-map-marker-alt"></i> Delta state, Nigeria</p>
+      <p><i class="fas fa-phone"></i> +234 707 314 5274</p>
+      <p><i class="fas fa-envelope"></i> ekerecollins68@gmail.com.com</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 CEWSTITCHES. All rights reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
